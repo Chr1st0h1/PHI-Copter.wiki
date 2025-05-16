@@ -1,9 +1,9 @@
-# SiK Telemetry Radio V3
+# SiK Telemetry Radio V3 Documentation
 
 [Documentation SiK Radio from Holybro](https://docs.holybro.com/radio/sik-telemetry-radio-v3)
 
 
-# SIK Telemetry Radio Usage and Documentation
+# SIK Telemetry Radio Usage
 
 ## 1. Sending AT Commands to a SiK Radio on Ubuntu
 
