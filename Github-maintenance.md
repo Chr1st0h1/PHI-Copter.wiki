@@ -1,3 +1,5 @@
+### Create an empty folder
+
 On GitHub, you cannot directly create an empty folder from the web interface, and folders do not show up on the main page unless they contain at least one file. However, you can absolutely organize your repository by creating folders and placing files inside them.
 
 Here’s how you can add a folder (directory) to your repository and put files in it:
